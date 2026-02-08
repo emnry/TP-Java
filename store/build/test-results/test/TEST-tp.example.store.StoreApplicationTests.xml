@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="tp.example.store.StoreApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-02-08T12:08:40.232Z" hostname="ARCTIC" time="0.372">
+  <properties/>
+  <testcase name="contextLoads()" classname="tp.example.store.StoreApplicationTests" time="0.372"/>
+  <system-out><![CDATA[13:08:39.084 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [tp.example.store.StoreApplicationTests]: StoreApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:08:39.183 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration tp.example.store.StoreApplication for test class tp.example.store.StoreApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.10)
+
+2026-02-08T13:08:39.483+01:00  INFO 24568 --- [store] [    Test worker] tp.example.store.StoreApplicationTests   : Starting StoreApplicationTests using Java 17.0.12 with PID 24568 (started by ethan in C:\Users\ethan\Downloads\store\store)
+2026-02-08T13:08:39.484+01:00  INFO 24568 --- [store] [    Test worker] tp.example.store.StoreApplicationTests   : No active profile set, falling back to 1 default profile: "default"
+2026-02-08T13:08:40.221+01:00  INFO 24568 --- [store] [    Test worker] tp.example.store.StoreApplicationTests   : Started StoreApplicationTests in 0.914 seconds (process running for 1.719)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
